@@ -1,0 +1,26 @@
+// Función para lanzar confetti durante X segundos
+function lanzarConfetti() {
+  var duracion = 3 * 1000; // 3 segundos
+  var fin = Date.now() + duracion;
+
+  (function frame() {
+    confetti({
+      particleCount: 5,
+      angle: 60,
+      spread: 55,
+      origin: { x: 0 }
+    });
+    confetti({
+      particleCount: 5,
+      angle: 120,
+      spread: 55,
+      origin: { x: 1 }
+    });
+
+    if (Date.now() < fin) {
+      requestAnimationFrame(frame);
+    }
+  }());
+}
+
+

@@ -1,0 +1,127 @@
+/* Fondo oscuro con gradiente tipo "arcade" */
+body {
+  font-family: 'Press Start 2P', 'Orbitron', sans-serif; /* Fuente gamer */
+  background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  animation: fondoAnimado 10s ease infinite;
+  background-size: 200% 200%;
+  color: #fff;
+}
+
+/* Animación suave del fondo */
+@keyframes fondoAnimado {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Contenedor principal */
+.container {
+  background: rgba(20, 20, 20, 0.9);
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 255, 204, 0.7);
+  text-align: center;
+  width: 100%;
+  max-width: 420px;
+  animation: fadeIn 0.8s ease-in-out;
+  border: 3px solid #00ffc3;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Título */
+h1 {
+  color: #00ffc3;
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-shadow: 0 0 8px #00ffc3, 0 0 15px #00f7ff;
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Label */
+label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #fff;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+/* Inputs */
+input[type="number"] {
+  padding: 12px;
+  border: 2px solid #00ffc3;
+  border-radius: 10px;
+  font-size: 16px;
+  text-align: center;
+  background: #111;
+  color: #fff;
+  outline: none;
+  transition: 0.3s;
+}
+
+input[type="number"]:focus {
+  border-color: #ff00cc;
+  box-shadow: 0 0 12px #ff00cc;
+}
+
+/* Botón estilo arcade */
+button {
+  background: linear-gradient(135deg, #ff00cc, #3333ff);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 0 10px #ff00cc;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px #ff00cc, 0 0 30px #3333ff;
+}
+
+/* Link tipo botón */
+a {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 10px 20px;
+  background: #222;
+  border: 2px solid #00ffc3;
+  color: #00ffc3;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+
+a:hover {
+  background: #00ffc3;
+  color: #111;
+  transform: scale(1.05);
+  box-shadow: 0 0 12px #00ffc3;
+}
+
